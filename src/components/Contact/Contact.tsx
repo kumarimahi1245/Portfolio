@@ -14,8 +14,8 @@ export function Contact(){
       </header>
       <div className="contacts">
         <div>
-        <a href="mailto:princechaubey1895@gmail.com"><img src={emailIcon} alt="Email" /></a> 
-          <a href="mailto:princechaubey1895@gmail.com">princechaubey1895@gmail.com</a>
+        <a href="mailto:Kumarimahi417@gmail.com"><img src={emailIcon} alt="Email" /></a> 
+          <a href="mailto:Kumarimahi417@gmail.com">Kumarimahi417@gmail.com</a>
         </div>
  
       </div>
