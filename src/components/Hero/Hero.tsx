@@ -16,10 +16,10 @@ export function Hero() {
           <p>Hello <img src={Hello} alt="Hello" width="20px"/>, I'm</p>
         </ScrollAnimation>
         <ScrollAnimation animateIn="fadeInUp" delay={0.2 * 1000}>
-          <h1>Kumar Ashish</h1>
+          <h1>Mahi Kumari</h1>
         </ScrollAnimation>
         <ScrollAnimation animateIn="fadeInUp" delay={0.4 * 1000}>
-          <h3>Passionate FullStack Developer</h3>
+          <h3>Passionate Graphic Designer, UI/UX Designer and Fronted Developer</h3>
         </ScrollAnimation>
         <ScrollAnimation animateIn="fadeInUp" delay={0.6 * 1000}>
           <p className="small-resume"></p>
@@ -31,14 +31,14 @@ export function Hero() {
         </ScrollAnimation>
         <ScrollAnimation animateIn="fadeInUp" delay={1 * 1000}>
       <div className="social-media"><a
-        href="https://www.linkedin.com/in/kumar-ashish-70a485314/"
+        href="https://www.linkedin.com/in/mahikumari23/"
         target="_blank"
         rel="noreferrer"
       >
         <img src={linkedin} alt="Linkedin" />
       </a>
         <a
-          href="https://github.com/Prince-chaubey"
+          href="https://github.com/kumarimahi1245"
           target="_blank"
           rel="noreferrer"
         >
