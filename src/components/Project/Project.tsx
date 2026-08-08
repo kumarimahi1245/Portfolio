@@ -2,8 +2,7 @@ import { useState } from "react";
 import { Container } from "./styles";
 import externalLink from "../../assets/external-link.svg";
 import ScrollAnimation from "react-animate-on-scroll";
-import bakery from "../../assets/bakery.jpg";
-import menured from "../../assets/menu-red-new.png";
+
 
 export type ProjectCategory = "ad-creatives" | "social-media" | "email-designs" | "ui-ux";
 
