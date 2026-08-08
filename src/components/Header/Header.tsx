@@ -2,7 +2,6 @@ import { Container } from './styles'
 import { BrowserRouter as Router } from 'react-router-dom'
 import { NavHashLink, HashLink } from 'react-router-hash-link'
 import { useState } from 'react'
-import Resume from '../../assets/mahi kumari cv.pdf'
 
 export function Header() {
   const [isActive, setActive] = useState(false)
@@ -41,7 +40,12 @@ export function Header() {
           <NavHashLink smooth to="#contact" onClick={closeMenu}>
             Contact
           </NavHashLink>
-          <a href={Resume} download className="button">
+          <a
+            href="https://drive.google.com/file/d/1wwqSDl0efGLrnSKen9U7ECYy9omG5MNj/view?usp=drive_link"
+            target="_blank"
+            rel="noreferrer"
+            className="button"
+          >
             Resume
           </a>
         </nav>
