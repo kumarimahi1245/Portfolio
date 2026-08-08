@@ -11,6 +11,8 @@ import reactIcon from "../../assets/react-icon.svg";
 import typescriptIcon from "../../assets/typescript-icon.svg";
 import htmlIcon from "../../assets/html-icon.svg";
 import cssIcon from "../../assets/css-icon.svg";
+import photoshopIcon from "../../assets/photoshop.svg";
+import premiereProIcon from "../../assets/premiere-pro.svg";
 
 export function About() {
   return (
@@ -130,6 +132,20 @@ export function About() {
             <ScrollAnimation animateIn="fadeInUp" delay={400}>
               <img src={cssIcon} alt="CSS3" />
               <span>CSS3</span>
+            </ScrollAnimation>
+          </div>
+
+          <div className="hability">
+            <ScrollAnimation animateIn="fadeInUp" delay={450}>
+              <img src={photoshopIcon} alt="Photoshop" />
+              <span>Photoshop</span>
+            </ScrollAnimation>
+          </div>
+
+          <div className="hability">
+            <ScrollAnimation animateIn="fadeInUp" delay={500}>
+              <img src={premiereProIcon} alt="Premiere Pro" />
+              <span>Premiere Pro</span>
             </ScrollAnimation>
           </div>
 
