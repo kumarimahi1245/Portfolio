@@ -26,7 +26,7 @@ export function About() {
           <p>
             Hello! I'm <strong>Mahi Kumari</strong>, an innovative and detail-oriented creative professional with expertise in
             <strong> Graphic Design</strong>,
-            <strong> UI/UX Development</strong>, and
+            <strong> UI/UX Designing</strong>, and
             <strong> Video Editing</strong>. Passionate about translating complex ideas into visually compelling, user-centric digital experiences. Adept at designing impactful brand identities, intuitive user interfaces, and engaging multimedia content that drives audience engagement and business growth.
           </p>
         </ScrollAnimation>
